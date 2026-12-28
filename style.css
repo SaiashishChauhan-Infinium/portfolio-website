@@ -1551,16 +1551,16 @@ textarea.form-input {
   color: #0a66c2;
 }
 
-/* Twitter Hover styling */
-.connect-card.twitter:hover {
-  border-color: rgba(29, 161, 242, 0.5);
-  box-shadow: 0 15px 30px rgba(29, 161, 242, 0.15), var(--shadow-glass);
+/* Email / Gmail Hover styling */
+.connect-card.email:hover {
+  border-color: rgba(234, 67, 53, 0.5);
+  box-shadow: 0 15px 30px rgba(234, 67, 53, 0.15), var(--shadow-glass);
 }
-.connect-card.twitter .connect-card-glow {
-  background: radial-gradient(circle, rgba(29, 161, 242, 0.2) 0%, transparent 70%);
+.connect-card.email .connect-card-glow {
+  background: radial-gradient(circle, rgba(234, 67, 53, 0.2) 0%, transparent 70%);
 }
-.connect-card.twitter i {
-  color: #1da1f2;
+.connect-card.email i {
+  color: #ea4335;
 }
 
 @media (max-width: 600px) {
